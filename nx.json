@@ -60,9 +60,5 @@
       "style": "scss",
       "type": "component"
     }
-  },
-  "nxCloudId": "6b2276b4fd2bf96acb7fdef9",
-  "affected": {
-    "legacy": true
   }
 }
