@@ -16,7 +16,34 @@ allowBuilds:
 minimumReleaseAge: 10080
 # レビュー済み lockfile の frozen install では公開日チェックを再適用しない
 # 新規解決（pnpm add / update）では minimumReleaseAge が効く
+# パッケージ名で除外する。バージョンは付けない
 minimumReleaseAgeExclude:
+  - '@analogjs/*'
+  - '@angular-devkit/*'
   - '@angular-eslint/*'
+  - '@angular/*'
+  - '@firebase/*'
+  - '@oxc-project/*'
+  - '@playwright/*'
+  - '@rolldown/*'
+  - '@schematics/angular'
+  - '@types/node'
+  - '@typescript-eslint/*'
   - angular-eslint
+  - eslint
+  - eslint-plugin-playwright
+  - eslint-scope
+  - firebase
+  - firebase-tools
+  - jsdom
+  - lru-cache
+  - playwright
+  - playwright-core
+  - postcss
+  - prettier
+  - rolldown
+  - tough-cookie
+  - typescript-eslint
+  - vite
+  - whatwg-url
 trustLockfile: true
